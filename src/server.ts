@@ -14,7 +14,7 @@ const links = new Map<string, Link>();
 const port = Number(process.env.PORT) || 3000;
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, "../public")));
+app.use(express.static(path.join(__dirname, "client")));
 
 app.get("/api/health", (_req: Request, res: Response) => {
   res.json({ status: "ok" });
